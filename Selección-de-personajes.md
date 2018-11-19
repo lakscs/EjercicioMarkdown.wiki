@@ -2,4 +2,4 @@
 
 ![Character list](https://github.com/lakscs/EjercicioMarkdown/blob/master/Wiki%20Resources/Character_list.jpg?raw=true)
 
-[Selección de personajes](Home)
+[Home](Home)
