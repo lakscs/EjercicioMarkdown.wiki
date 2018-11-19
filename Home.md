@@ -11,3 +11,5 @@
 ### Combos
 ***Lo realmente importante en este juego es saber moverse, defenderse y encontrar las aperturas de nuestro rival para poder iniciar nuestros combos, de modo que si en esto somos mejores que nuestro enemigo, probablemente podremos derrotarle sin muchas dificultades aunque nuestras combinaciones de golpes no sean demasiado largas. Eso sí, evidentemente conviene que sepamos realizar combos más o menos dañinos para que cada vez que encontremos una apertura podamos maximizar nuestro daño y podamos derrotar al enemigo antes de que pueda recuperarse.*** 
 ![ImgRen](https://github.com/lakscs/EjercicioMarkdown/blob/master/Wiki%20Resources/Imagenrelleno_001.jpg)
+
+[Combos](Combos)
